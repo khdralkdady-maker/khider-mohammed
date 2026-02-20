@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Khider Mohammed - Professional Frontend Developer Portfolio">
+    <title>Khider Mohammed | Frontend Developer</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js"></script>
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <div class="logo">Khider<span>.Dev</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="nav-btn">Hire Me</a></li>
+            </ul>
+            <div class="menu-icon"><i class="fas fa-bars"></i></div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero container">
+            <div class="hero-content">
+                <div class="profile-wrapper">
+                    <img src="assets/image/IMG_1319.JPG" alt="Khider Mohammed" class="profile-img">
+                </div>
+                <h1 class="fade-in">Hi, I'm <span>Khider Mohammed</span></h1>
+                <p class="subtitle">Building Digital Experiences with Precision & Passion</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href=":root {
+  --primary: #6366f1;
+  --primary-dark: #4f46e5;
+  --secondary: #ec4899;
+  --bg-body: #f8fafc;
+  --bg-nav: #0f172a;
+  --text-dark: #1e293b;
+  --text-light: #64748b;
+  --white: #ffffff;
+  --shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--text-dark);
+  background-color: var(--bg-body);
+  font-size: 18px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--bg-nav);
+  padding: 1rem 10%;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  color: var(--white);
+  font-weight: 800;
+  font-size: 1.5rem;
+  letter-spacing: -1px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin-left: 30px;
+}
+
+.nav-links a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+  color: var(--primary);
+}
+
+.hero {
+  padding: 180px 20px 100px;
+  text-align: center;
+  background: radial-gradient(circle at 50% 0%, #e0e7ff 0%, var(--bg-body) 70%);
+}
+
+.profile-img {
+  width: 350px;
+  height: 250px;
+  border-radius: 24px;
+  object-fit: cover;
+  box-shadow: var(--shadow);
+  margin-bottom: 40px;
+  border: 8px solid var(--white);
+  transition: transform 0.4s ease;
+}
+
+.profile-img:hover {
+  transform: translateY(-10px) rotate(1deg);
+}
+
+.hero h1 {
+  font-size: 4.5rem;
+  font-weight: 900;
+  letter-spacing: -2px;
+  margin-bottom: 20px;
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: var(--text-light);
+}
+
+.btn {
+  padding: 16px 45px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 12px;
+  text-decoration: none;
+  background: var(--primary);
+  color: var(--white);
+  display: inline-block;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.4);
+}
+
+.btn:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 20px 25px -5px rgba(99, 102, 241, 0.5);
+}
+
+section {
+  padding: 100px 10%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+}
+
+h2::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 60px;
+  height: 6px;
+  background: var(--primary);
+  border-radius: 10px;
+}
+
+.project-card {
+  background: var(--white);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.8rem;
+  }
+  .profile-img {
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+  }
+  .nav-links {
+    display: none;
+  }
+}" class="assets/cv/Khider_Mohammed_CV.pdf" download>Download CV</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills container">
+            <h2 class="section-title">Technical Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                    <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3 & Sass</h3>
+                    <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <div class="progress-bar"><div class="progress" data-width="75%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-git-alt"></i>
+                    <h3>Git & GitHub</h3>
+                    <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects container">
+            <h2 class="section-title">Latest Works</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-img">
+                        <img src="assets/image/Screenshot 2026-01-29 115427.png" alt="Student Management System">
+                        <div class="project-overlay">
+                            <a href="#" class="view-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Student Management</h3>
+                        <p>A full system to manage academic records with ease.</p>
+                        <div class="tags"><span>JS</span><span>Logic</span></div>
+                    </div>
+                </article>
+                </div>
+        </section>
+
+        <section id="calculator" class="calculator-section">
+            <div class="container">
+                <div class="calc-card">
+                    <h2><i class="fas fa-calculator"></i> GPA Calculator</h2>
+                    <div class="input-group">
+                        <input type="number" id="mark1" placeholder="Course 1 Mark">
+                        <input type="number" id="mark2" placeholder="Course 2 Mark">
+                        <input type="number" id="mark3" placeholder="Course 3 Mark">
+                        <button id="calculateBtn" class="btn-calc">Calculate Now</button>
+                    </div>
+                    <div id="gpaResult" class="result-display"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Let's Connect</h2>
+                    <p>Have a project in mind? Let's build something amazing together.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-control">
+                        <input type="text" id="name" required placeholder="Full Name">
+                    </div>
+                    <div class="form-control">
+                        <input type="email" id="email" required placeholder="Email Address">
+                    </div>
+                    <textarea id="message" required placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 <span>Khider Mohammed</span>. Made with ❤️</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
